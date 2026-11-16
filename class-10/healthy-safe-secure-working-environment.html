@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700&display=swap">
+<title>Class 10 IT 402 – Healthy, Safe and Secure Working Environment</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+ --bg:#f2f8f8;--card:#ffffff;--ink:#1d2f3d;--muted:#566b7a;--line:#d8e8ea;--head:#0b3c5d;
+ --teal:#1f9d94;--coral:#ff7a59;--sun:#ffc857;--violet:#7c6cf0;--sky:#3a9bdc;
+ --soft:#f4fafa;--note:#e6f4fc;--warn:#fff4d9;--ok:#e3f6ec;--okink:#14613f;--code:#fde8ef;--codeink:#a3295a;--btn:#0b3c5d;--btnink:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
+ --bg:#0e1d28;--card:#16293a;--ink:#e6f1f5;--muted:#9db4c2;--line:#27425a;--head:#8fd3ff;
+ --teal:#3cc7bb;--coral:#ff9378;--sun:#ffd37a;--violet:#a79bff;--sky:#62b6ec;
+ --soft:#1b3246;--note:#173a55;--warn:#4a3d17;--ok:#17402f;--okink:#8fe3b7;--code:#4a2336;--codeink:#ffb3cf;--btn:#8fd3ff;--btnink:#0e1d28}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --bg:#0e1d28;--card:#16293a;--ink:#e6f1f5;--muted:#9db4c2;--line:#27425a;--head:#8fd3ff;
+ --teal:#3cc7bb;--coral:#ff9378;--sun:#ffd37a;--violet:#a79bff;--sky:#62b6ec;
+ --soft:#1b3246;--note:#173a55;--warn:#4a3d17;--ok:#17402f;--okink:#8fe3b7;--code:#4a2336;--codeink:#ffb3cf;--btn:#8fd3ff;--btnink:#0e1d28}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Nunito",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3,summary,nav strong{font-family:"Baloo 2","Trebuchet MS",system-ui,sans-serif}
+header{position:relative;overflow:hidden;background:linear-gradient(120deg,#0b3c5d 0%,#1d7a8c 60%,#1f9d94 110%);color:#fff;padding:44px 6% 38px}
+header>*{position:relative}
+header .sh{position:absolute;border-radius:50%}
+.h1s{width:170px;height:170px;right:-40px;top:-60px;background:var(--sun);opacity:.95}
+.h2s{width:80px;height:80px;right:150px;bottom:-40px;background:var(--coral)}
+.h3s{width:24px;height:24px;right:300px;top:30px;background:#fff;opacity:.5}
+.h4s{width:44px;height:44px;right:60px;bottom:30px;border:6px solid rgba(255,255,255,.45)}
+header>span{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:3px 14px;border-radius:999px;font-weight:700;font-size:14px}
+header h1{font-size:clamp(30px,6vw,46px);font-weight:800;margin:12px 0 6px;line-height:1.1}
+header p{max-width:760px;margin:0 0 12px;color:#dff3f1}
+header b{display:block;color:#ffe3a1}
+.actions{max-width:1120px;margin:auto;padding:16px 18px 0}
+button{background:var(--btn);color:var(--btnink);border:0;border-radius:999px;padding:9px 18px;cursor:pointer;margin:0 8px 8px 0;font:700 14px "Nunito",system-ui,sans-serif}
+button.secondary{background:var(--soft);color:var(--head);border:1px solid var(--line)}
+.layout{max-width:1120px;margin:auto;padding:16px 18px 28px;display:grid;grid-template-columns:240px 1fr;gap:20px}
+header .wrap{max-width:1120px;margin:auto}
+.toolbar{display:flex;flex-wrap:wrap;margin-bottom:10px}
+main{min-width:0}
+nav{position:sticky;top:12px;align-self:start;max-height:90vh;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 14px}
+nav strong{display:block;color:var(--head);font-size:18px;margin:0 6px 6px}
+nav a{display:block;text-decoration:none;color:var(--ink);padding:5px 10px;border-radius:10px;font-size:14px;font-weight:600;border-left:4px solid var(--c,var(--teal))}
+nav a+a{margin-top:3px}
+nav a:hover{background:var(--soft)}
+nav a:nth-of-type(5n+1){--c:var(--teal)}nav a:nth-of-type(5n+2){--c:var(--coral)}nav a:nth-of-type(5n+3){--c:var(--sun)}nav a:nth-of-type(5n+4){--c:var(--violet)}nav a:nth-of-type(5n){--c:var(--sky)}
+.intro,main>section{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c,var(--teal));border-radius:22px;padding:22px 24px;margin-bottom:18px}
+main>section:nth-of-type(5n+1){--c:var(--teal)}main>section:nth-of-type(5n+2){--c:var(--coral)}main>section:nth-of-type(5n+3){--c:var(--sun)}main>section:nth-of-type(5n+4){--c:var(--violet)}main>section:nth-of-type(5n){--c:var(--sky)}
+h2{font-size:24px;font-weight:800;color:var(--head);margin:0 0 10px;padding-bottom:8px;border-bottom:3px dotted var(--c,var(--teal))}
+h3{font-size:18px;font-weight:700;color:var(--head);margin:20px 0 6px;display:flex;align-items:center;gap:8px}
+h3::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c,var(--teal));flex:none}
+p{margin:8px 0}
+a{color:var(--sky)}
+table{border-collapse:separate;border-spacing:0;width:100%;margin:12px 0;font-size:14px;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:block;overflow-x:auto}
+td,th{border-bottom:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--c,var(--teal));color:#fff}
+main>section:nth-of-type(5n+3) th{color:#3a2c00}
+tbody tr:nth-child(even) td{background:var(--soft)}
+.note,.warn{padding:12px 16px;margin:14px 0;border-radius:14px}
+.note{background:var(--note);border-left:6px solid var(--sky)}
+.warn{background:var(--warn);border-left:6px solid var(--sun)}
+.mini{background:var(--soft);border:1px dashed var(--c,var(--teal));padding:12px 16px;border-radius:14px;margin:10px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid .mini p{margin:4px 0 0}
+code{background:var(--code);color:var(--codeink);padding:1px 7px;border-radius:6px;font-size:.92em}
+pre{background:#10283a;color:#d8f1ee;padding:14px 16px;border-radius:14px;overflow:auto}
+pre code{background:none;color:inherit;padding:0}
+ul{padding-left:22px}li::marker{color:var(--c,var(--teal))}
+ol.steps{counter-reset:s;list-style:none;padding:0}
+ol.steps li{counter-increment:s;background:var(--soft);margin:7px 0;padding:9px 14px 9px 50px;position:relative;border-radius:14px}
+ol.steps li::before{content:counter(s);position:absolute;left:11px;top:9px;background:var(--c,var(--teal));color:#fff;border-radius:50%;width:28px;height:28px;text-align:center;line-height:28px;font-weight:800;font-size:14px}
+main>section:nth-of-type(5n+3) ol.steps li::before{color:#3a2c00}
+.q{padding:14px 0;border-bottom:1px dashed var(--line)}
+.q label{display:block;margin:4px 0;padding:5px 12px;background:var(--soft);border-radius:10px}
+details{border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:10px 0;background:var(--card)}
+summary{cursor:pointer;font-weight:700;color:var(--head)}
+.ans{color:var(--okink);background:var(--ok);padding:10px 14px;margin-top:8px;border-radius:10px;border-left:5px solid var(--teal)}
+.tag{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:3px 14px;border-radius:999px;font-weight:700;font-size:14px;color:#fff}
+.callout{background:var(--note);border-left:6px solid var(--sky);padding:12px 16px;margin:14px 0;border-radius:14px}
+.tile{background:var(--soft);border:1px dashed var(--c,var(--teal));padding:12px 16px;border-radius:14px}
+.grid{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+h4{font-size:16px;font-weight:700;color:var(--head);margin:14px 0 4px}
+.options{margin:6px 0;padding:8px 14px;background:var(--soft);border-radius:12px;line-height:1.9}
+.small{font-size:.9rem;color:var(--muted)}
+details>p{background:var(--ok);color:var(--okink);padding:10px 14px;margin:8px 0 0;border-radius:10px;border-left:5px solid var(--teal)}
+footer{text-align:center;color:var(--muted);padding:20px}
+@media(max-width:850px){.layout{grid-template-columns:1fr}nav{position:static;max-height:none}main>section,.intro{padding:18px}header{padding:34px 5% 30px}}
+@media print{body{background:#fff;color:#000;font-size:11pt}nav,.toolbar,button{display:none!important}.layout{display:block;max-width:none;padding:0}details>*{display:block}details summary{display:none}.intro,main>section{border:1px solid #ccc;border-top:5px solid var(--c,var(--teal));break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}header,th,ol.steps li::before{-webkit-print-color-adjust:exact;print-color-adjust:exact}details .ans{display:block}}
+</style>
+<style>.homebar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;background:#0b3c5d;color:#fff;padding:8px 18px;font:700 14px system-ui,sans-serif}.homebar a{color:#ffe3a1;text-decoration:none}.homebar span{color:#cfe8f0}@media print{.homebar{display:none}}</style><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E📚%3C/text%3E%3C/svg%3E"></head>
+<body><div class="homebar"><a href="../index.html">← All chapters</a><span>Class 10 • IT 402</span></div>
+<header><i class="sh h1s"></i><i class="sh h2s"></i><i class="sh h3s"></i><i class="sh h4s"></i><div class="wrap"><span class="tag">CBSE • Information Technology (402) • Class 10</span><h1>Healthy, Safe and Secure Working Environment</h1><p>Complete chapter notes, important definitions, practical computer-lab examples, quick revision tables, MCQs and written-answer practice.</p></div></header>
+<div class="layout">
+<nav><strong>Chapter Navigation</strong>
+<a href="#overview">Chapter overview</a><a href="#hss">1. Health, safety & security</a><a href="#hazards">2. Workplace hazards</a><a href="#controls">3. Hazard control & safety rules</a><a href="#quality">4. Workplace quality</a><a href="#ergonomics">5. Ergonomics & computer health</a><a href="#accidents">6. Accidents & emergencies</a><a href="#evacuation">7. Evacuation</a><a href="#fire">8. Fire safety</a><a href="#revision">Quick revision</a><a href="#mcq">Practice MCQs</a><a href="#written">Written questions</a><a href="#audit">Coverage check</a>
+</nav>
+<main>
+<div class="toolbar"><button id="pr">Print / Save as PDF</button><button class="secondary" id="ex">Show all answers</button><button class="secondary" id="co">Hide all answers</button></div>
+<div class="intro" id="overview"><h2>Chapter Overview</h2>
+<p>A healthy, safe and secure workplace protects people from injury, illness, stress, damage to equipment and other threats. Everyone in an organisation has a role in keeping the workplace safe. This unit covers workplace policies, hazards, ergonomics, cleanliness, accident response, evacuation and fire safety.</p>
+<div class="grid"><div class="tile"><b>Health</b><br>Physical, mental and social well-being.</div><div class="tile"><b>Safety</b><br>Preventing accidents, injuries and exposure to hazards.</div><div class="tile"><b>Security</b><br>Protection of people, equipment, information and the workplace from threats.</div></div>
+<div class="callout"><b>Remember:</b> A hazard is a possible source of harm; risk is the likelihood or chance that the hazard will cause harm.</div></div>
+
+<section id="hss"><h2>1. Health, Safety and Security at Workplace</h2>
+<h3>1.1 Health</h3><p>Health is the state of physical, mental and social well-being. A healthy workplace provides hygienic surroundings, clean drinking water, well-maintained washrooms, proper ventilation and reasonable working conditions.</p>
+<h3>1.2 Safety</h3><p>Safety means protecting people from hazards and reducing the possibility of accidents or injuries. Organisations should create clear safety rules, train employees and practise emergency procedures.</p>
+<h3>1.3 Security</h3><p>Security means protecting employees, visitors, computer systems, equipment and property from threats. A security department may coordinate personal safety, computer-system security, electrical safety and equipment safety.</p>
+<h3>1.4 Health, Safety and Security (HSS) policies</h3><p>An HSS policy is a written statement by an employer describing the organisation's commitment to protecting employees and others. It sets objectives, responsibilities, procedures and protective measures.</p>
+<h4>Why are HSS policies needed?</h4><ul><li>Show the organisation's commitment to employee well-being.</li><li>Prevent injuries, illness and damage.</li><li>Define the safety responsibilities and accountability of staff.</li><li>Support compliance with applicable laws and occupational health and safety requirements.</li><li>Build trust among employees, visitors and other stakeholders.</li></ul>
+</section>
+
+<section id="hazards"><h2>2. Workplace Safety Hazards</h2><p>A workplace hazard is anything that may cause injury, illness, damage to property or harm to the environment.</p>
+<h3>2.1 Common categories of hazards</h3>
+<table><tr><th>Hazard type</th><th>Examples</th><th>Possible harm</th></tr>
+<tr><td>Physical</td><td>Noise, vibration, heat, poor lighting, electricity, moving machinery</td><td>Burns, hearing damage, electric shock, injury</td></tr>
+<tr><td>Ergonomic</td><td>Repeated typing, awkward posture, poorly arranged desk</td><td>Back, neck, shoulder and wrist pain</td></tr>
+<tr><td>Chemical</td><td>Cleaning chemicals, fumes, vapours, solvents</td><td>Skin, eye or respiratory irritation</td></tr>
+<tr><td>Biological</td><td>Bacteria, viruses, contaminated water or waste</td><td>Infections and illness</td></tr>
+<tr><td>Psychosocial</td><td>Work pressure, long hours, conflict, bullying</td><td>Stress, anxiety, reduced concentration</td></tr>
+</table>
+<h3>2.2 Physical hazards</h3><p>These arise from the physical work environment, such as floors, stairs, walls, machinery, electrical installations and equipment.</p>
+<h3>2.3 Slips, trips and falls</h3><ul><li><b>Slip:</b> Loss of grip between footwear and floor, often because the floor is wet or slippery.</li><li><b>Trip:</b> A foot strikes an object or uneven surface, causing loss of balance.</li><li><b>Fall:</b> A person falls from the same level or from a height.</li></ul>
+<p>Prevention: clean spills immediately, keep walkways clear, secure loose cables, use warning signs, maintain stairs and floors, and provide proper lighting. Use a “Wet Floor” sign after mopping.</p>
+<h3>2.4 Electrical hazards</h3><p>Common causes include exposed or damaged wires, faulty equipment, overloaded sockets, poor earthing and contact with live conductors. Never touch electrical equipment with wet hands. Keep liquids away, report damaged cables and allow trained technicians to inspect or repair equipment.</p>
+<h3>2.5 Fire hazards</h3><p>Fire may result from electrical faults, careless use or storage of flammable materials, combustible waste and unsafe housekeeping. Keep exits clear, store materials correctly and know the locations of alarms and suitable extinguishers.</p>
+<h3>2.6 Hazards while using computers</h3><ul><li>Poor posture and sitting for too long.</li><li>Repetitive keyboard and mouse movements.</li><li>Screen glare and eye strain.</li><li>Incorrect chair, desk or monitor height.</li><li>Stress and reduced physical activity.</li></ul>
+<h3>2.7 Office equipment and handling objects</h3><p>Sharp tools can cause cuts; poorly maintained equipment can cause injury. Heavy objects lifted with a bent back or twisted posture can cause muscle strain. Use equipment only after learning the correct procedure, follow manuals and ask for assistance with heavy loads.</p>
+<h3>2.8 Stress at work</h3><p>Long working hours, excessive workload and conflicts can cause stress. Manage workload, communicate respectfully, take breaks, maintain work-life balance and use healthy relaxation practices.</p>
+<h3>2.9 Working-environment hazards</h3><p>Poor ventilation, unsuitable furniture, inadequate lighting, overcrowding, noise and uncomfortable temperatures can affect health and productivity. Improve the work area and report unsafe conditions.</p>
+</section>
+
+<section id="controls"><h2>3. Hazard Control Measures and Safety Guidelines</h2>
+<h3>3.1 Basic order of hazard control</h3><ol><li><b>Eliminate:</b> Remove the hazard or change the process so it no longer exists.</li><li><b>Isolate / engineering control:</b> Separate people from the hazard, for example by guarding machinery or insulating a dangerous part.</li><li><b>Minimise the remaining risk:</b> Improve ventilation, use safe procedures and provide suitable personal protective equipment (PPE).</li></ol>
+<div class="callout"><b>Exam point:</b> Eliminating the hazard at its source is the preferred first step. PPE is important but should not replace practical higher-level controls.</div>
+<h3>3.2 General safety guidelines</h3><ul><li>Keep the workplace clean, tidy and properly lit.</li><li>Store chemicals in labelled, closed containers in appropriate places.</li><li>Wear suitable PPE such as gloves, goggles or masks when required.</li><li>Avoid loose clothing and jewellery near moving machinery.</li><li>Switch off equipment when it is not required and follow shutdown procedures.</li><li>Do not misuse switches, sockets or machine controls.</li><li>Do not use damaged plugs, cables or equipment; report them.</li><li>Keep food and water away from electrical equipment.</li><li>Follow instructions and attend safety training.</li></ul>
+</section>
+
+<section id="quality"><h2>4. Workplace Quality Measures</h2>
+<h3>4.1 Air and water quality monitoring</h3><p>Air and water samples may be examined using physical, chemical and biological methods. Physical checks examine properties such as appearance or particles; chemical tests examine substances such as pH or contaminants; biological tests examine microorganisms or biological indicators.</p>
+<h3>4.2 Guidelines for clean air and clean water</h3><ul><li>Reduce dust, solid particles and harmful gas emissions.</li><li>Encourage public transport, car-pooling or a no-vehicle day where practical.</li><li>Control pollution that contributes to smog.</li><li>Prevent sewage and wastewater from contaminating clean water sources.</li><li>Avoid excessive fertiliser and pesticide use that may pollute groundwater.</li></ul>
+<h3>4.3 Importance of cleanliness</h3><p>Cleanliness reduces accidents, pests, contamination and illness. It makes work easier, safer and more comfortable. Every employee should keep their work area and tools clean, not only housekeeping staff.</p>
+</section>
+
+<section id="ergonomics"><h2>5. Office Ergonomics and Computer Health</h2>
+<h3>5.1 Ergonomics</h3><p>Ergonomics is the science of designing and arranging workplaces, equipment and tasks so that people can use them comfortably, efficiently and safely. Good ergonomics reduces strain and injuries and can improve productivity.</p>
+<h3>5.2 Common warning signs and solutions</h3>
+<table><tr><th>Warning sign</th><th>Possible cause</th><th>Helpful adjustment</th></tr>
+<tr><td>Sore lower back</td><td>Insufficient lumbar support</td><td>Use the chair backrest or lumbar support.</td></tr>
+<tr><td>Stiff neck</td><td>Monitor too low/high or turned sideways</td><td>Place monitor directly in front at a comfortable eye level.</td></tr>
+<tr><td>Sore shoulders</td><td>Reaching forward repeatedly</td><td>Bring keyboard, mouse and frequently used items closer.</td></tr>
+<tr><td>Wrist strain</td><td>Repeated movement, bent wrists, tight mouse grip</td><td>Keep wrists neutral; avoid gripping tightly; adjust mouse position.</td></tr>
+<tr><td>Dry eyes</td><td>Reduced blinking while focusing</td><td>Blink normally and take regular eye breaks.</td></tr>
+<tr><td>Eye strain</td><td>Glare, reflections or unsuitable viewing conditions</td><td>Adjust screen position and lighting; use blinds if needed.</td></tr>
+</table>
+<h3>5.3 Correct computer workstation setup</h3><ul><li>Keep the monitor directly in front and at a comfortable height; avoid glare.</li><li>Keep the screen at a comfortable viewing distance, approximately an arm's length for many users.</li><li>Use a stable, adjustable chair with back support; keep feet supported.</li><li>Keep elbows near the body and wrists in a neutral position while typing.</li><li>Place the keyboard and mouse close together and at a comfortable level.</li><li>Use a desk with enough space and a low-reflective surface.</li><li>Allow space to change posture and move freely.</li><li>Balance screen brightness with room lighting; avoid direct reflections.</li><li>Take short breaks, stretch and look away from the screen periodically.</li></ul>
+<h3>5.4 Musculoskeletal problems</h3><p>Musculoskeletal problems affect muscles, joints, tendons and related body parts, including the neck, back, shoulders, arms and wrists. Poor posture, unsuitable furniture and long periods without movement can contribute to them.</p>
+<h3>5.5 Occupational Overuse Syndrome (OOS) / Repetitive Strain Injury (RSI)</h3><p>OOS, also called RSI, refers to pain or discomfort associated with repeated movements or sustained work. It may affect the neck, shoulders, wrists and fingers. Maintain good posture, keep elbows close to the body, use a light mouse grip and take breaks.</p>
+<h3>5.6 Carpal Tunnel Syndrome and Computer Vision Syndrome</h3><ul><li><b>Carpal Tunnel Syndrome:</b> Pressure on a nerve at the wrist can cause pain, numbness or tingling in the hand and fingers.</li><li><b>Computer Vision Syndrome:</b> Eye discomfort associated with prolonged screen use, such as tired or dry eyes, blurred vision and headaches.</li></ul>
+<h3>5.7 Stress and sleeping problems</h3><p>Long hours and work pressure can affect mood, attention and sleep. Screen light late in the evening may interfere with the body's sleep-wake rhythm and melatonin production. Maintain a regular sleep routine, reduce screen use before bedtime and manage stress early.</p>
+<h3>5.8 Safety with electricity</h3><div class="warn"><b>Important:</b> Never touch, unplug or repair electrical equipment with wet hands. Do not pour water on electrical equipment or an electrical fire. Keep liquids away and report faults to a qualified person.</div>
+</section>
+
+<section id="accidents"><h2>6. Prevent Accidents and Emergencies</h2>
+<h3>6.1 Accident and emergency</h3><table><tr><th>Accident</th><th>Emergency</th></tr><tr><td>An unplanned or unforeseen event that may cause injury, loss or damage.</td><td>A serious situation requiring immediate action to protect people or property.</td></tr></table>
+<h3>6.2 Guidelines for handling accidents and emergencies</h3><ol><li>Recognise and correctly identify the accident or emergency.</li><li>Get appropriate help promptly and follow the organisation's procedure.</li><li>Stay calm and prevent further injury; do not guess or take unsafe action.</li><li>Work within your training, responsibility and authority. Give medical assistance only if trained to do so.</li><li>Follow instructions from senior staff and emergency services.</li></ol>
+<h3>6.3 Types of accidents</h3><ul><li><b>Trip and fall:</b> Loose wires, objects in aisles or raised thresholds cause someone to trip.</li><li><b>Slip and fall:</b> Wet floors, spilled liquids or damaged tiles cause loss of grip.</li><li><b>Moving-object accidents:</b> Trolleys, falling objects or improperly secured fixtures may strike or injure people.</li></ul>
+<h3>6.4 What to do after an accident</h3><ul><li>Make sure the scene is safe before approaching.</li><li>Call the appropriate first-aid or emergency personnel.</li><li>Do not move a seriously injured person unless there is immediate danger or trained responders direct you.</li><li>Inform the supervisor and report the likely cause.</li><li>Assist with an investigation so the hazard can be corrected.</li></ul>
+<h3>6.5 Emergency readiness</h3><div class="grid"><div class="tile"><b>First-aid kit</b><br>Accessible, stocked and checked regularly.</div><div class="tile"><b>Emergency contacts</b><br>Police, fire service, ambulance and site security.</div><div class="tile"><b>Emergency equipment</b><br>Fire alarms and suitable extinguishers kept operational.</div><div class="tile"><b>Emergency exits</b><br>Clearly identified, unlocked as required and unobstructed.</div></div>
+</section>
+
+<section id="evacuation"><h2>7. Evacuation Procedures</h2><p>Evacuation is the organised movement of people away from a dangerous area to a safe location.</p>
+<h3>General evacuation steps</h3><ol><li>Know the evacuation coordinator and the organisation's emergency plan.</li><li>Leave promptly through the nearest safe emergency exit.</li><li>Use stairs; do not use lifts or escalators during a fire evacuation.</li><li>Do not stop to collect personal belongings.</li><li>Assist people who need help if it is safe to do so.</li><li>Proceed to the designated assembly point.</li><li>Report missing persons to the responsible coordinator; do not re-enter until authorised.</li></ol>
+<div class="callout"><b>School / computer-lab example:</b> On hearing the alarm, stop work, leave equipment, follow the teacher or floor warden, use the marked staircase and assemble at the designated area. Do not return to the lab for a bag or phone.</div>
+</section>
+
+<section id="fire"><h2>8. Fire Hazards and Safety Procedures</h2>
+<h3>8.1 Main sources of fire risk</h3><ul><li>Electrical faults, overloaded sockets and damaged power cords.</li><li>Combustible materials such as paper, cloth and wood.</li><li>Flammable materials such as certain liquids, gases and grease.</li><li>Poor storage and unsafe housekeeping.</li></ul>
+<h3>8.2 Fire prevention measures</h3><ul><li>Inspect electrical cords and equipment regularly.</li><li>Store flammable materials safely and away from ignition sources.</li><li>Keep fire exits and access to extinguishers clear.</li><li>Ensure alarms and extinguishers are inspected and maintained.</li><li>Mark fire equipment and first-aid stations clearly.</li><li>Report damaged electrical or fire-safety equipment immediately.</li></ul>
+<h3>8.3 Fire classes in the chapter</h3><table><tr><th>Class</th><th>Material / example</th></tr><tr><td>A</td><td>Ordinary solid materials such as wood, cloth and paper.</td></tr><tr><td>B</td><td>Flammable liquids, grease and gases.</td></tr><tr><td>C</td><td>Electrical equipment / energised electrical fires (as classified in the referenced study material).</td></tr><tr><td>D</td><td>Combustible metals such as magnesium, potassium and sodium.</td></tr></table>
+<h3>8.4 Extinguishers: study comparison</h3><table><tr><th>Extinguisher</th><th>Use described in the study notes</th><th>Important caution</th></tr><tr><td>Water</td><td>Class A ordinary combustibles</td><td>Never use on energised electrical equipment or flammable-liquid fires.</td></tr><tr><td>CO₂</td><td>Commonly used for electrical equipment and some flammable-liquid fires</td><td>Use only where the extinguisher label and local procedure permit.</td></tr><tr><td>Dry chemical powder</td><td>Used for certain flammable-liquid and electrical risks</td><td>Check the exact rating printed on the extinguisher.</td></tr><tr><td>ABC dry powder</td><td>Broad multi-purpose rating for common Class A, B and electrical risks</td><td>Do not assume it is suitable for combustible-metal fires; Class D needs a specialist agent.</td></tr></table>
+<div class="warn"><b>Safety clarification:</b> Fire classifications and extinguisher ratings can vary by national standard and equipment label. The source page's claim that an ABC powder extinguisher is suitable for A, B, C and D is not a safe general rule—ordinary ABC powder is not a substitute for a Class D metal-fire agent. In a real emergency, raise the alarm, evacuate and use an extinguisher only if trained, the fire is small, and the extinguisher label confirms suitability.</div>
+</section>
+
+<section id="revision"><h2>Quick Revision: Important Terms</h2>
+<table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Hazard</td><td>Anything with the potential to cause harm.</td></tr><tr><td>Risk</td><td>Chance or likelihood that harm will occur.</td></tr><tr><td>HSS policy</td><td>Written organisational commitment and procedures for health, safety and security.</td></tr><tr><td>Ergonomics</td><td>Designing work and equipment to fit people for safe, comfortable use.</td></tr><tr><td>PPE</td><td>Personal protective equipment, such as gloves, goggles and masks.</td></tr><tr><td>RSI / OOS</td><td>Repetitive strain injury / occupational overuse syndrome.</td></tr><tr><td>Evacuation</td><td>Organised movement from danger to a safe place.</td></tr><tr><td>First aid</td><td>Immediate basic assistance given to an injured or suddenly ill person.</td></tr><tr><td>Assembly point</td><td>Designated safe place where people gather after evacuation.</td></tr></table>
+<h3>Five exam-ready reminders</h3><ol><li>Hazard = source of harm; risk = chance of harm.</li><li>Elimination is the first preferred hazard-control measure.</li><li>Ergonomics prevents strain through correct workstation design and posture.</li><li>During evacuation, use stairs, not lifts or escalators.</li><li>Never use water on an electrical fire; follow the extinguisher's actual rating.</li></ol>
+</section>
+
+<section id="mcq"><h2>Practice MCQs (Original practice set)</h2><p class="small">Select “Show answer” to check your response. These are freshly written practice questions based on the chapter themes, not a verbatim copy of the linked question bank.</p>
+<div id="questions">
+<div class="q"><b>1. What is a workplace hazard?</b><div class="options">a) A reward for employees<br>b) Anything that can cause harm<br>c) A staff meeting<br>d) A work schedule</div><details><summary>Show answer</summary><p><b>b)</b> Anything that can cause harm.</p></details></div>
+<div class="q"><b>2. Risk refers to:</b><div class="options">a) The chance of harm occurring<br>b) A safety poster<br>c) A type of equipment<br>d) A first-aid kit</div><details><summary>Show answer</summary><p><b>a)</b> The chance or likelihood of harm occurring.</p></details></div>
+<div class="q"><b>3. Which is the preferred first step in hazard control?</b><div class="options">a) Ignore the hazard<br>b) Eliminate the hazard<br>c) Only provide gloves<br>d) Put up a notice and do nothing</div><details><summary>Show answer</summary><p><b>b)</b> Eliminate the hazard at its source.</p></details></div>
+<div class="q"><b>4. Which department commonly coordinates personal and equipment security?</b><div class="options">a) Security department<br>b) Canteen<br>c) Transport booking<br>d) Accounts only</div><details><summary>Show answer</summary><p><b>a)</b> Security department.</p></details></div>
+<div class="q"><b>5. A wet floor is most likely to cause:</b><div class="options">a) A slip<br>b) A software error<br>c) A data leak<br>d) A power increase</div><details><summary>Show answer</summary><p><b>a)</b> A slip and fall.</p></details></div>
+<div class="q"><b>6. A loose cable across a passage creates a:</b><div class="options">a) Trip hazard<br>b) Biological hazard<br>c) Sleep disorder<br>d) Water hazard</div><details><summary>Show answer</summary><p><b>a)</b> Trip hazard.</p></details></div>
+<div class="q"><b>7. What should be done with a damaged electrical cable?</b><div class="options">a) Continue using it<br>b) Cover it with paper<br>c) Stop using it and report it<br>d) Touch the exposed wire to test it</div><details><summary>Show answer</summary><p><b>c)</b> Stop using it and report it to the responsible person.</p></details></div>
+<div class="q"><b>8. Which is an ergonomic hazard?</b><div class="options">a) Repetitive typing with poor posture<br>b) A fire alarm<br>c) A locked door<br>d) A clean drinking-water tap</div><details><summary>Show answer</summary><p><b>a)</b> Repetitive typing with poor posture.</p></details></div>
+<div class="q"><b>9. Ergonomics is concerned with:</b><div class="options">a) Designing work for safe and comfortable human use<br>b) Increasing screen glare<br>c) Storing chemicals<br>d) Repairing roads</div><details><summary>Show answer</summary><p><b>a)</b> Designing work and equipment to fit people.</p></details></div>
+<div class="q"><b>10. Which action helps prevent eye strain?</b><div class="options">a) Increase glare<br>b) Take periodic eye breaks<br>c) Sit extremely close to the monitor<br>d) Never blink</div><details><summary>Show answer</summary><p><b>b)</b> Take periodic eye breaks and adjust lighting.</p></details></div>
+<div class="q"><b>11. RSI is also called:</b><div class="options">a) Occupational Overuse Syndrome<br>b) Water pollution<br>c) Fire class A<br>d) First aid</div><details><summary>Show answer</summary><p><b>a)</b> Occupational Overuse Syndrome (OOS).</p></details></div>
+<div class="q"><b>12. Which may be a symptom of Carpal Tunnel Syndrome?</b><div class="options">a) Tingling or numbness in the hand<br>b) Hearing loss<br>c) Toothache<br>d) Fever only</div><details><summary>Show answer</summary><p><b>a)</b> Pain, numbness or tingling in the hand and fingers.</p></details></div>
+<div class="q"><b>13. Which is a psychosocial workplace hazard?</b><div class="options">a) Excessive work pressure<br>b) Loose floor tile<br>c) Exposed wire<br>d) Sharp blade</div><details><summary>Show answer</summary><p><b>a)</b> Excessive work pressure.</p></details></div>
+<div class="q"><b>14. Air and water quality may be analysed by:</b><div class="options">a) Physical, chemical and biological methods<br>b) Financial and musical methods<br>c) Typing and printing<br>d) Only visual inspection</div><details><summary>Show answer</summary><p><b>a)</b> Physical, chemical and biological methods.</p></details></div>
+<div class="q"><b>15. Who is responsible for keeping their work area and tools clean?</b><div class="options">a) Every employee<br>b) Only visitors<br>c) Only the principal<br>d) Nobody</div><details><summary>Show answer</summary><p><b>a)</b> Every employee shares responsibility.</p></details></div>
+<div class="q"><b>16. Which is a good workstation practice?</b><div class="options">a) Keep the monitor directly in front<br>b) Twist the neck continuously<br>c) Bend wrists sharply<br>d) Keep cables across walkways</div><details><summary>Show answer</summary><p><b>a)</b> Keep the monitor directly in front at a comfortable height.</p></details></div>
+<div class="q"><b>17. Wet hands should never be used to:</b><div class="options">a) Touch electrical equipment<br>b) Hold a book<br>c) Write on paper<br>d) Turn a page</div><details><summary>Show answer</summary><p><b>a)</b> Touch electrical equipment.</p></details></div>
+<div class="q"><b>18. An emergency is a situation that:</b><div class="options">a) Requires immediate action<br>b) Can always be ignored<br>c) Is part of a normal timetable<br>d) Never involves risk</div><details><summary>Show answer</summary><p><b>a)</b> Requires immediate action and attention.</p></details></div>
+<div class="q"><b>19. After an accident, the first priority is to:</b><div class="options">a) Ensure the scene is safe and get appropriate help<br>b) Hide the incident<br>c) Blame someone<br>d) Move every injured person immediately</div><details><summary>Show answer</summary><p><b>a)</b> Ensure safety and call appropriate help.</p></details></div>
+<div class="q"><b>20. A first-aid kit should be:</b><div class="options">a) Easily accessible and maintained<br>b) Kept locked away with no access<br>c) Empty<br>d) Used as a storage box</div><details><summary>Show answer</summary><p><b>a)</b> Easily accessible and regularly checked.</p></details></div>
+<div class="q"><b>21. During evacuation, people should use:</b><div class="options">a) Lifts<br>b) Escalators<br>c) Safe stairs and marked exits<br>d) Any locked door</div><details><summary>Show answer</summary><p><b>c)</b> Safe stairs and marked emergency exits.</p></details></div>
+<div class="q"><b>22. Where should people gather after leaving a building?</b><div class="options">a) Assembly point<br>b) Computer lab<br>c) Storage room<br>d) Lift lobby</div><details><summary>Show answer</summary><p><b>a)</b> Designated assembly point.</p></details></div>
+<div class="q"><b>23. Which is an example of a natural emergency?</b><div class="options">a) Earthquake<br>b) Keyboard failure<br>c) Printer jam<br>d) Missing stationery</div><details><summary>Show answer</summary><p><b>a)</b> Earthquake.</p></details></div>
+<div class="q"><b>24. Which material is a Class A example in the chapter's fire table?</b><div class="options">a) Paper<br>b) Petrol<br>c) Magnesium<br>d) Energised wiring</div><details><summary>Show answer</summary><p><b>a)</b> Paper (also wood and cloth).</p></details></div>
+<div class="q"><b>25. Flammable liquids and grease are listed as:</b><div class="options">a) Class A<br>b) Class B<br>c) Class C<br>d) Class D</div><details><summary>Show answer</summary><p><b>b)</b> Class B in the chapter's classification.</p></details></div>
+<div class="q"><b>26. Magnesium and sodium are examples of:</b><div class="options">a) Class A<br>b) Class B<br>c) Class C<br>d) Class D</div><details><summary>Show answer</summary><p><b>d)</b> Class D combustible metals.</p></details></div>
+<div class="q"><b>27. Water extinguishers are generally suitable for:</b><div class="options">a) Ordinary Class A combustibles<br>b) Electrical fires<br>c) Burning metal<br>d) All fires</div><details><summary>Show answer</summary><p><b>a)</b> Ordinary Class A combustibles. Never use water on energised electrical equipment.</p></details></div>
+<div class="q"><b>28. What should you do if an electrical appliance starts sparking?</b><div class="options">a) Continue working<br>b) Pour water on it<br>c) Keep away, alert others and report it<br>d) Open it with bare hands</div><details><summary>Show answer</summary><p><b>c)</b> Keep away, alert others and report the danger.</p></details></div>
+<div class="q"><b>29. Which item is PPE?</b><div class="options">a) Protective goggles<br>b) Desk calendar<br>c) Mouse pad<br>d) Notice board</div><details><summary>Show answer</summary><p><b>a)</b> Protective goggles.</p></details></div>
+<div class="q"><b>30. Why should emergency exits be kept clear?</b><div class="options">a) To allow quick and safe evacuation<br>b) To store boxes<br>c) To reduce lighting<br>d) To block visitors</div><details><summary>Show answer</summary><p><b>a)</b> To allow people to leave quickly and safely.</p></details></div>
+<div class="q"><b>31. Which practice can reduce screen glare?</b><div class="options">a) Use blinds and adjust monitor position<br>b) Face a bright window directly<br>c) Increase reflections<br>d) Turn off all room lights</div><details><summary>Show answer</summary><p><b>a)</b> Use blinds and position the screen to avoid reflections.</p></details></div>
+<div class="q"><b>32. A chair for computer work should ideally be:</b><div class="options">a) Stable and adjustable with back support<br>b) Without a backrest<br>c) Too high to support feet<br>d) Unstable</div><details><summary>Show answer</summary><p><b>a)</b> Stable and adjustable with suitable back support.</p></details></div>
+<div class="q"><b>33. The purpose of a “Wet Floor” sign is to:</b><div class="options">a) Warn people of a slipping hazard<br>b) Decorate the corridor<br>c) Mark an assembly point<br>d) Identify a fire extinguisher</div><details><summary>Show answer</summary><p><b>a)</b> Warn people about a slippery floor.</p></details></div>
+<div class="q"><b>34. Employees should give medical assistance only:</b><div class="options">a) Within their training and competence<br>b) After guessing the treatment<br>c) When asked by a passer-by, regardless of skill<br>d) By using any available chemical</div><details><summary>Show answer</summary><p><b>a)</b> Within their training and competence.</p></details></div>
+<div class="q"><b>35. Which action helps prevent work-related stress?</b><div class="options">a) Healthy breaks and workload management<br>b) Working without rest<br>c) Avoiding all communication<br>d) Ignoring symptoms</div><details><summary>Show answer</summary><p><b>a)</b> Healthy breaks, communication and workload management.</p></details></div>
+</div></section>
+
+<section id="written"><h2>Written / Competency-Based Questions with Answer Hints</h2>
+<details><summary>1. Differentiate between health, safety and security.</summary><p>Health is physical, mental and social well-being. Safety means preventing accidents and injuries. Security means protecting people, systems and property from threats.</p></details>
+<details><summary>2. Define hazard and risk with one example each.</summary><p>A hazard is a source of possible harm, such as a loose electrical wire. Risk is the likelihood of harm, such as someone receiving an electric shock by touching the exposed wire.</p></details>
+<details><summary>3. State four reasons why an organisation needs HSS policies.</summary><p>To show commitment to employee welfare, prevent injuries and illness, define responsibilities, and ensure staff follow consistent safety procedures and applicable requirements.</p></details>
+<details><summary>4. Explain any four common workplace hazards.</summary><p>Physical hazards (noise/electricity), ergonomic hazards (poor posture/repetition), chemical hazards (fumes/cleaners), biological hazards (microorganisms) and psychosocial hazards (stress/conflict).</p></details>
+<details><summary>5. Explain the basic hierarchy of hazard control.</summary><p>First eliminate the hazard; if it cannot be eliminated, isolate it or use engineering controls; then minimise remaining risk through safe procedures, ventilation and suitable PPE.</p></details>
+<details><summary>6. Write five safety rules for a computer laboratory.</summary><p>Keep liquids away; do not touch equipment with wet hands; report damaged cables; keep walkways clear; maintain correct posture; avoid overloading sockets; switch off equipment according to procedure.</p></details>
+<details><summary>7. What is ergonomics? Give four benefits.</summary><p>Ergonomics designs workstations and tasks to fit people. It reduces discomfort and injury, supports good posture, improves comfort and can improve productivity.</p></details>
+<details><summary>8. What is RSI/OOS? How can it be prevented?</summary><p>It is pain or discomfort linked to repetitive or sustained work. Use correct posture, keep wrists neutral, avoid tight mouse grip, keep elbows close and take regular breaks.</p></details>
+<details><summary>9. Differentiate between an accident and an emergency.</summary><p>An accident is an unplanned event that may cause injury or damage. An emergency is a serious situation that requires immediate action to protect people or property.</p></details>
+<details><summary>10. List the steps to follow during an evacuation.</summary><p>Follow the coordinator, use the nearest safe exit and stairs, do not collect belongings, help others if safe, reach the assembly point and report missing persons.</p></details>
+<details><summary>11. What should be done when a person is injured at work?</summary><p>Ensure the area is safe, call trained first-aid/emergency help, avoid unsafe handling, inform the supervisor and report the likely cause. Give care only within your training.</p></details>
+<details><summary>12. Explain four measures for preventing fire in a workplace.</summary><p>Inspect wiring, store flammable materials safely, keep exits clear, maintain alarms/extinguishers and report faults promptly.</p></details>
+<details><summary>13. Why should water not be used on an electrical fire?</summary><p>Water can conduct electricity and expose the person using it to electric shock. Raise the alarm, evacuate and only use an appropriately rated extinguisher if trained and safe.</p></details>
+<details><summary>14. Explain how cleanliness improves workplace safety.</summary><p>It removes obstacles and spills, reduces slips and trips, limits contamination and pests, and creates a more comfortable and efficient work area.</p></details>
+<details><summary>15. A student notices a damaged power cable in the computer lab. What should the student do?</summary><p>Do not touch or use it. Keep others away, inform the teacher/lab in-charge and ensure the equipment is taken out of use until checked by an authorised technician.</p></details>
+</section>
+
+<section id="audit"><h2>Coverage and Study Notes</h2>
+<p>This resource has been organised against the main sections of the supplied notes page: workplace health, safety and security; HSS policies; hazards and controls; workplace quality; office ergonomics and computer health; accidents and emergencies; evacuation; fire hazards, fire classes and extinguishers.</p>
+<p>The linked MCQ page contains 68 questions. This HTML includes 35 original practice MCQs rather than reproducing the entire online question bank. Use the linked MCQ page for additional question practice.</p>
+<div class="warn"><b>Accuracy note:</b> Fire class names and extinguisher ratings must be checked against the extinguisher label and local fire-safety standard. The study material's broad claim that ABC powder covers Class D is not generally safe; combustible-metal fires require a suitable specialist Class D agent.</div>
+<p class="small">Prepared as a learning aid from the two supplied references, with explanations and safety clarifications added for student understanding. Software and workplace procedures can differ by organisation.</p>
+</section>
+</main></div><footer>Class 10 Information Technology (402) • Healthy, Safe and Secure Working Environment</footer>
+<script>var d=function(o){document.querySelectorAll("details").forEach(function(x){x.open=o})};document.getElementById("pr").addEventListener("click",function(){window.print()});document.getElementById("ex").addEventListener("click",function(){d(true)});document.getElementById("co").addEventListener("click",function(){d(false)});</script></body></html>
